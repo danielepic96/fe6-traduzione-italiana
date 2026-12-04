@@ -45,7 +45,7 @@ Hai trovato un refuso, un testo che esce dal riquadro o una grafica non tradotta
 
 ## Uso e distribuzione
 
-La patch è gratuita. Puoi condividerla, modificarla e usarla come base per altri progetti (correzioni, versioni alternative, altre traduzioni) liberamente, a patto di citare gli autori della traduzione italiana e mantenere i crediti della traduzione inglese su cui si basa. Non distribuire ROM già patchate: condividi solo la patch.
+La patch è gratuita. Puoi condividerla, modificarla e usarla come base per altri progetti (correzioni, versioni alternative, altre traduzioni) liberamente, anche senza citare gli autori della traduzione italiana. Vanno però mantenuti i crediti della traduzione inglese 1.2.1 su cui si basa. Non distribuire ROM già patchate: condividi solo la patch.
 
 ## Crediti
 
