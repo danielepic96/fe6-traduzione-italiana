@@ -37,7 +37,7 @@ La ROM non è inclusa e non verrà fornita.
 |---|---|
 | ![Menu](screenshots/menu.png) | ![Dialogo](screenshots/dialogo.png) |
 | ![Battaglia](screenshots/battaglia.png) | ![Dati personali di Roy](screenshots/status.png) |
-| ![Capitolo](screenshots/capitolo.png) | |
+| ![Capitolo](screenshots/capitolo.png) | ![Mappa del continente](screenshots/mappa.png) |
 
 ## Segnalazioni
 
