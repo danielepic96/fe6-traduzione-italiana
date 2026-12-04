@@ -36,7 +36,8 @@ La ROM non è inclusa e non verrà fornita.
 | | |
 |---|---|
 | ![Menu](screenshots/menu.png) | ![Dialogo](screenshots/dialogo.png) |
-| ![Capitolo](screenshots/capitolo.png) | ![Arena](screenshots/arena.png) |
+| ![Battaglia](screenshots/battaglia.png) | ![Dati personali di Roy](screenshots/status.png) |
+| ![Capitolo](screenshots/capitolo.png) | |
 
 ## Segnalazioni
 
