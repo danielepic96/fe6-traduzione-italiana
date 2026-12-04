@@ -26,7 +26,7 @@ La ROM non è inclusa e non verrà fornita.
 
 ## Come applicare la patch
 
-1. Scarica `FE6_Patch_ITA_v1.0.ups` dalla sezione [Releases](../../releases).
+1. Scarica la patch dalla sezione [Releases](../../releases).
 2. Apri [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) nel browser (oppure usa Flips).
 3. Seleziona la ROM giapponese e la patch, poi applica.
 4. Gioca il file risultante con un emulatore (mGBA consigliato) o su flashcart.
